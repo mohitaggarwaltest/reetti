@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary-maroon: #790D25;
+    --deep-burgundy: #4B0718;
+    --antique-gold: #B8863B;
+    --champagne-gold: #D6B36A;
+    --ivory-bg: #FFF9F0;
+    --warm-cream: #F7EBDD;
+    --text-primary: #32131C;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--ivory-bg);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-luxury {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .font-hindi {
+    font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+  }
+}
+
+/* Glassmorphism & Luxury effects */
+.glass-gold {
+  background: rgba(255, 249, 240, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(184, 134, 59, 0.25);
+}
+
+.glass-burgundy {
+  background: rgba(75, 7, 24, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(214, 179, 106, 0.28);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #B8863B 0%, #D6B36A 50%, #B8863B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.maroon-gradient-bg {
+  background: linear-gradient(135deg, #790D25 0%, #4B0718 100%);
+}
+
+.gold-border {
+  border-color: rgba(184, 134, 59, 0.3);
+}
+
+/* Subtle Shimmer & Gold Glow */
+@keyframes shimmerGold {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.gold-shimmer {
+  background: linear-gradient(90deg, rgba(184,134,59,0) 0%, rgba(214,179,106,0.4) 50%, rgba(184,134,59,0) 100%);
+  background-size: 200% 100%;
+  animation: shimmerGold 4s infinite ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF9F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #B8863B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #790D25;
+}
